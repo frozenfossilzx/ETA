@@ -89,6 +89,15 @@ app/src/test/                      Unit tests
 .github/workflows/android.yml      CI: tests + debug APK on every push / PR
 ```
 
+## Build without Android Studio (GitHub only)
+
+1. Create a new repository on github.com.
+2. Unzip the project, then **Add file > Upload files** and drag in *everything inside* the folder
+   (make sure `.github/workflows/android.yml` is included; if your file manager hides dot-folders,
+   create it via **Add file > Create new file** and paste the contents).
+3. Commit to `main`. Open the **Actions** tab; the *Android CI* run builds the app (about 5-8 minutes).
+4. Open the finished run, download the **ecco-text-assistant-debug** artifact, unzip it and install the APK.
+
 ## Publishing to GitHub
 
 ```bash
